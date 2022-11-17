@@ -14,6 +14,7 @@ http://
 
 ### Agenda
 
+* 自我介绍
 * 介绍 SIG-Testing及成立目的
 * 介绍 NebulaGraph-Bench 项目
 * 介绍 benchmark 活动，如何向 NebulaGraph-Bench 提交 PR
